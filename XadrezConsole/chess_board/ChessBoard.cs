@@ -30,7 +30,10 @@ namespace XadrezConsole.chess_board
 
         public void PutPiace(Piace piace, Position position)
         {
-           
+           if(exitPiace(position))
+            {
+                throw new chessboardException("there is already a piece in this position");
+            }
             piace.Position = position;
             Piaces[position.x, position.y] = piace;
         }

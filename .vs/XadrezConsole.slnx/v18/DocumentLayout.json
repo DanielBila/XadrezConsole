@@ -3,20 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\danie\\source\\repos\\XadrezConsole\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{BF80C627-7CDE-B00A-BB68-8F4EC6B38342}|XadrezConsole\\XadrezConsole.csproj|c:\\users\\danie\\source\\repos\\xadrezconsole\\xadrezconsole\\chass\\chessposition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF80C627-7CDE-B00A-BB68-8F4EC6B38342}|XadrezConsole\\XadrezConsole.csproj|solutionrelative:xadrezconsole\\chass\\chessposition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{BF80C627-7CDE-B00A-BB68-8F4EC6B38342}|XadrezConsole\\XadrezConsole.csproj|c:\\users\\danie\\source\\repos\\xadrezconsole\\xadrezconsole\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BF80C627-7CDE-B00A-BB68-8F4EC6B38342}|XadrezConsole\\XadrezConsole.csproj|solutionrelative:xadrezconsole\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BF80C627-7CDE-B00A-BB68-8F4EC6B38342}|XadrezConsole\\XadrezConsole.csproj|c:\\users\\danie\\source\\repos\\xadrezconsole\\xadrezconsole\\chess_board\\chessboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BF80C627-7CDE-B00A-BB68-8F4EC6B38342}|XadrezConsole\\XadrezConsole.csproj|solutionrelative:xadrezconsole\\chess_board\\chessboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{BF80C627-7CDE-B00A-BB68-8F4EC6B38342}|XadrezConsole\\XadrezConsole.csproj|c:\\users\\danie\\source\\repos\\xadrezconsole\\xadrezconsole\\chess_board\\position.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF80C627-7CDE-B00A-BB68-8F4EC6B38342}|XadrezConsole\\XadrezConsole.csproj|solutionrelative:xadrezconsole\\chess_board\\position.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{BF80C627-7CDE-B00A-BB68-8F4EC6B38342}|XadrezConsole\\XadrezConsole.csproj|c:\\users\\danie\\source\\repos\\xadrezconsole\\xadrezconsole\\chess_board\\piace.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BF80C627-7CDE-B00A-BB68-8F4EC6B38342}|XadrezConsole\\XadrezConsole.csproj|solutionrelative:xadrezconsole\\chess_board\\piace.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BF80C627-7CDE-B00A-BB68-8F4EC6B38342}|XadrezConsole\\XadrezConsole.csproj|c:\\users\\danie\\source\\repos\\xadrezconsole\\xadrezconsole\\chess_board\\position.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BF80C627-7CDE-B00A-BB68-8F4EC6B38342}|XadrezConsole\\XadrezConsole.csproj|solutionrelative:xadrezconsole\\chess_board\\position.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{BF80C627-7CDE-B00A-BB68-8F4EC6B38342}|XadrezConsole\\XadrezConsole.csproj|c:\\users\\danie\\source\\repos\\xadrezconsole\\xadrezconsole\\chess_board\\chessboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF80C627-7CDE-B00A-BB68-8F4EC6B38342}|XadrezConsole\\XadrezConsole.csproj|solutionrelative:xadrezconsole\\chess_board\\chessboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{BF80C627-7CDE-B00A-BB68-8F4EC6B38342}|XadrezConsole\\XadrezConsole.csproj|c:\\users\\danie\\source\\repos\\xadrezconsole\\xadrezconsole\\chess_board\\exception\\chessboardexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -42,23 +46,37 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 0,
+              "Title": "ChessPosition.cs",
+              "DocumentMoniker": "C:\\Users\\danie\\source\\repos\\XadrezConsole\\XadrezConsole\\Chass\\ChessPosition.cs",
+              "RelativeDocumentMoniker": "XadrezConsole\\Chass\\ChessPosition.cs",
+              "ToolTip": "C:\\Users\\danie\\source\\repos\\XadrezConsole\\XadrezConsole\\Chass\\ChessPosition.cs",
+              "RelativeToolTip": "XadrezConsole\\Chass\\ChessPosition.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAIwAwAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T04:15:07.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "chessboardException.cs",
               "DocumentMoniker": "C:\\Users\\danie\\source\\repos\\XadrezConsole\\XadrezConsole\\chess_board\\Exception\\chessboardException.cs",
               "RelativeDocumentMoniker": "XadrezConsole\\chess_board\\Exception\\chessboardException.cs",
               "ToolTip": "C:\\Users\\danie\\source\\repos\\XadrezConsole\\XadrezConsole\\chess_board\\Exception\\chessboardException.cs",
               "RelativeToolTip": "XadrezConsole\\chess_board\\Exception\\chessboardException.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-06T18:48:15.567Z"
+              "WhenOpened": "2026-04-06T18:48:15.567Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "Rook.cs",
               "DocumentMoniker": "C:\\Users\\danie\\source\\repos\\XadrezConsole\\XadrezConsole\\Chass\\Rook.cs",
               "RelativeDocumentMoniker": "XadrezConsole\\Chass\\Rook.cs",
@@ -70,7 +88,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "King.cs",
               "DocumentMoniker": "C:\\Users\\danie\\source\\repos\\XadrezConsole\\XadrezConsole\\Chass\\King.cs",
               "RelativeDocumentMoniker": "XadrezConsole\\Chass\\King.cs",
@@ -82,7 +100,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "Position.cs",
               "DocumentMoniker": "C:\\Users\\danie\\source\\repos\\XadrezConsole\\XadrezConsole\\chess_board\\Position.cs",
               "RelativeDocumentMoniker": "XadrezConsole\\chess_board\\Position.cs",
@@ -90,36 +108,38 @@
               "RelativeToolTip": "XadrezConsole\\chess_board\\Position.cs",
               "ViewState": "AgIAAA4AAAAAAAAAAAAIwAcAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-06T17:36:00.5Z"
+              "WhenOpened": "2026-04-06T17:36:00.5Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "ChessBoard.cs",
               "DocumentMoniker": "C:\\Users\\danie\\source\\repos\\XadrezConsole\\XadrezConsole\\chess_board\\ChessBoard.cs",
               "RelativeDocumentMoniker": "XadrezConsole\\chess_board\\ChessBoard.cs",
               "ToolTip": "C:\\Users\\danie\\source\\repos\\XadrezConsole\\XadrezConsole\\chess_board\\ChessBoard.cs",
               "RelativeToolTip": "XadrezConsole\\chess_board\\ChessBoard.cs",
-              "ViewState": "AgIAAB4AAAAAAAAAAAA9wCgAAAAvAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-06T17:35:28.882Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Piace.cs",
               "DocumentMoniker": "C:\\Users\\danie\\source\\repos\\XadrezConsole\\XadrezConsole\\chess_board\\Piace.cs",
               "RelativeDocumentMoniker": "XadrezConsole\\chess_board\\Piace.cs",
               "ToolTip": "C:\\Users\\danie\\source\\repos\\XadrezConsole\\XadrezConsole\\chess_board\\Piace.cs",
               "RelativeToolTip": "XadrezConsole\\chess_board\\Piace.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAQwA8AAAAaAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-06T17:34:59.631Z"
+              "WhenOpened": "2026-04-06T17:34:59.631Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "Color.cs",
               "DocumentMoniker": "C:\\Users\\danie\\source\\repos\\XadrezConsole\\XadrezConsole\\chess_board\\Enum\\Color.cs",
               "RelativeDocumentMoniker": "XadrezConsole\\chess_board\\Enum\\Color.cs",
@@ -131,13 +151,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\danie\\source\\repos\\XadrezConsole\\XadrezConsole\\Program.cs",
               "RelativeDocumentMoniker": "XadrezConsole\\Program.cs",
               "ToolTip": "C:\\Users\\danie\\source\\repos\\XadrezConsole\\XadrezConsole\\Program.cs",
               "RelativeToolTip": "XadrezConsole\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAvAAAAAAAAAA==",
+              "ViewState": "AgIAADAAAAAAAAAAAAAowAUAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-06T16:48:09.353Z",
               "EditorCaption": ""

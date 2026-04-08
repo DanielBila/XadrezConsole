@@ -12,3 +12,4 @@ C:\Users\danie\source\repos\XadrezConsole\XadrezConsole\obj\Debug\net10.0\refint
 C:\Users\danie\source\repos\XadrezConsole\XadrezConsole\obj\Debug\net10.0\XadrezConsole.pdb
 C:\Users\danie\source\repos\XadrezConsole\XadrezConsole\obj\Debug\net10.0\XadrezConsole.genruntimeconfig.cache
 C:\Users\danie\source\repos\XadrezConsole\XadrezConsole\obj\Debug\net10.0\ref\XadrezConsole.dll
+C:\Users\danie\source\repos\XadrezConsole\XadrezConsole\obj\Debug\net10.0\XadrezConsole.sourcelink.json

@@ -43,24 +43,20 @@ namespace XadrezConsole.chess_board
             positionValidation(position);
             return piace(position) != null;
         }
-
+        public bool validation(Position position)
+        {
+            if (position.x < 0 || position.x >= Lines || position.y < 0 || position.y >= Columns)
+            {
+                return false;
+            }
+            return true;
+        }
         public void positionValidation(Position position)
         {
-            bool validation(Position position)
-            {
-                if (position.x < 0 || position.x >= Lines || position.y < 0 || position.y >= Columns)
-                {
-                    return false;
-                }
-                return true;
-            }
             if(validation(position) == false)
             {
                 throw new chessboardException("invalid position");
             }
-
-
-
         }
 
 

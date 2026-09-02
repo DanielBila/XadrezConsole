@@ -2,7 +2,7 @@
 
 namespace XadrezConsole.chess_board
 {
-    internal class Piace
+    abstract class Piace
     {
         public Position Position { get; set; }
         public Color Color { get; set; }
@@ -16,5 +16,8 @@ namespace XadrezConsole.chess_board
             MoveCount = 0;
             ChessBoard = chessBoard;
         }
+
+        public abstract bool[,] PossibleMovement();
+
     }
 }

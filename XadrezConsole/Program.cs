@@ -1,6 +1,5 @@
 ﻿using XadrezConsole.Chass;
 using XadrezConsole.chess_board;
-using XadrezConsole.chess_board.Enum;
 using XadrezConsole.chess_board.Exception;
 namespace XadrezConsole
 {
@@ -8,64 +7,46 @@ namespace XadrezConsole
     {
         static void Main(string[] args)
         {
-            try
+            Console.OutputEncoding = System.Text.Encoding.UTF8;
+            ChessMatch match = new ChessMatch();
+
+            while (!match.Finished)
             {
-                ChessBoard chessBoard = new ChessBoard(8, 8);
-                chessBoard.PutPiace(new Rook(chessBoard, Color.Write), new Position(0, 0));
-                chessBoard.PutPiace(new Rook(chessBoard, Color.Black), new Position(2, 4));
-
-
-                PrintChessBoard(chessBoard);
-            }
-            catch (chessboardException m)
-            {
-                Console.WriteLine(m.Message);
-            }
-
-        }
-
-
-        // Function to print the chessboard.
-        public static void PrintChessBoard(ChessBoard chessBoard)
-        {
-            for (int i = 0; i < chessBoard.Lines; i++)
-            {
-                Console.Write($"{8 - i} ");
-                for (int j = 0; j < chessBoard.Columns; j++)
+                try
                 {
-                    
-                    if (chessBoard.Piaces[i, j] == null)
+                    Screen.Clear();
+                    Screen.PrintMatch(match);
+
+                    Console.WriteLine();
+                    Console.Write("Origem: ");
+                    Position origin = Screen.ReadChessPosition().ToPosition();
+                    match.ValidateOrigin(origin);
+
+                    bool[,] possibleMoves = match.Board.piace(origin)!.PossibleMovement();
+
+                    Screen.Clear();
+                    Screen.PrintChessBoard(match.Board, possibleMoves);
+
+                    Console.WriteLine();
+                    Console.Write("Destino: ");
+                    Position destination = Screen.ReadChessPosition().ToPosition();
+                    match.ValidateDestination(origin, destination);
+
+                    match.MakeMove(origin, destination);
+                }
+                catch (chessboardException e)
+                {
+                    Console.WriteLine(e.Message);
+                    Console.WriteLine("Pressione ENTER para continuar...");
+                    if (Console.ReadLine() == null)
                     {
-                        Console.Write("- ");
-                    }
-                    else
-                    {
-                        PrintPiace(chessBoard.Piaces[i,j]);
-                        Console.Write(" ");
+                        return;
                     }
                 }
-                Console.WriteLine("");
-            }
-            Console.WriteLine("  a b c d e f g h");
-        }
-        
-        public static void PrintPiace(Piace piace)
-        {
-            if(piace.Color == Color.Write)
-            {
-                Console.Write(piace);
-            }else
-            {
-                ConsoleColor aux = Console.ForegroundColor;
-                Console.ForegroundColor = ConsoleColor.Yellow;
-                Console.Write(piace);
-                Console.ForegroundColor = aux;
             }
 
-
-
-
-
+            Screen.Clear();
+            Screen.PrintMatch(match);
         }
     }
 }

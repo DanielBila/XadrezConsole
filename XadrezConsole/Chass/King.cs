@@ -1,75 +1,73 @@
 ﻿using XadrezConsole.chess_board;
-using XadrezConsole.chess_board.Enum; 
+using XadrezConsole.chess_board.Enum;
 namespace XadrezConsole.Chass
 {
     internal class King : Piace
     {
+        private readonly ChessMatch _match;
 
-
-        public King(ChessBoard chassboard, Color color)
+        public King(ChessBoard chassboard, Color color, ChessMatch match)
             : base(chassboard, color)
         {
+            _match = match;
         }
-        private bool CanMove(Position position)
+
+        private bool IsRookForCastling(Position position)
         {
-            Piace p = ChessBoard.piace(position);
-            return p == null || p.Color != Color;
+            if (!ChessBoard.validation(position))
+            {
+                return false;
+            }
+            Piace? p = ChessBoard.piace(position);
+            return p is Rook && p.Color == Color && p.MoveCount == 0;
+        }
+
+        private bool IsFree(int x, int y)
+        {
+            return ChessBoard.piace(x, y) == null;
+        }
+
+        private bool IsSafe(int x, int y)
+        {
+            return !_match.IsSquareAttacked(new Position(x, y), ChessMatch.Adversary(Color));
         }
 
         public override bool[,] PossibleMovement()
         {
             bool[,] mat = new bool[ChessBoard.Lines, ChessBoard.Columns];
-            
-            Position position = new Position(0, 0);
 
-            // North
-            position.SetValues(position.x - 1, position.y);
-            if (ChessBoard.validation(position) && CanMove(position))
+            // N, NE, E, SE, S, SW, W, NW
+            int[,] directions = { { -1, 0 }, { -1, 1 }, { 0, 1 }, { 1, 1 }, { 1, 0 }, { 1, -1 }, { 0, -1 }, { -1, -1 } };
+            for (int i = 0; i < directions.GetLength(0); i++)
             {
-                mat[position.x, position.y] = true;
+                Position position = new Position(Position.x + directions[i, 0], Position.y + directions[i, 1]);
+                if (ChessBoard.validation(position) && CanMove(position))
+                {
+                    mat[position.x, position.y] = true;
+                }
             }
-            // North East
-            position.SetValues(position.x - 1, position.y + 1);
-            if (ChessBoard.validation(position) && CanMove(position))
+
+            // Castling: king never moved and is not in check.
+            int x = Position.x;
+            int y = Position.y;
+            if (MoveCount == 0 && IsSafe(x, y))
             {
-                mat[position.x, position.y] = true;
+                // Short castling (king side)
+                if (IsRookForCastling(new Position(x, y + 3))
+                    && IsFree(x, y + 1) && IsFree(x, y + 2)
+                    && IsSafe(x, y + 1) && IsSafe(x, y + 2))
+                {
+                    mat[x, y + 2] = true;
+                }
+                // Long castling (queen side)
+                if (IsRookForCastling(new Position(x, y - 4))
+                    && IsFree(x, y - 1) && IsFree(x, y - 2) && IsFree(x, y - 3)
+                    && IsSafe(x, y - 1) && IsSafe(x, y - 2))
+                {
+                    mat[x, y - 2] = true;
+                }
             }
-            // East
-            position.SetValues(position.x, position.y + 1);
-            if (ChessBoard.validation(position) && CanMove(position))
-            {
-                mat[position.x, position.y] = true;
-            }
-            // South East
-            position.SetValues(position.x + 1, position.y + 1);
-            if (ChessBoard.validation(position) && CanMove(position))
-            {
-                mat[position.x, position.y] = true;
-            }
-            // South
-            position.SetValues(position.x + 1, position.y);
-            if (ChessBoard.validation(position) && CanMove(position))
-            {
-                mat[position.x, position.y] = true;
-            }
-            // South West
-            position.SetValues(position.x + 1, position.y - 1);
-            if (ChessBoard.validation(position) && CanMove(position))
-            {
-                mat[position.x, position.y] = true;
-            }
-            // West
-            position.SetValues(position.x, position.y - 1);
-            if (ChessBoard.validation(position) && CanMove(position))
-            {
-                mat[position.x, position.y] = true;
-            }
-            // North West
-            position.SetValues(position.x - 1, position.y - 1);
-            if (ChessBoard.validation(position) && CanMove(position))
-            {
-                mat[position.x, position.y] = true;
-            }          
+
             return mat;
         }
 

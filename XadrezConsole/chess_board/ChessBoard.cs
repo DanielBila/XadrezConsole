@@ -29,7 +29,7 @@ namespace XadrezConsole.chess_board
         {
             if (exitPiace(position))
             {
-                throw new chessboardException("Já existe uma peça nessa posição.");
+                throw new chessboardException("There is already a piece in this position.");
             }
             piace.Position = position;
             Piaces[position.x, position.y] = piace;
@@ -66,7 +66,7 @@ namespace XadrezConsole.chess_board
         {
             if (validation(position) == false)
             {
-                throw new chessboardException("Posição inválida.");
+                throw new chessboardException("Invalid position.");
             }
         }
     }

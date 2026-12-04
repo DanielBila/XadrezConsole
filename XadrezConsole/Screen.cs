@@ -24,38 +24,38 @@ namespace XadrezConsole
             Console.WriteLine();
             PrintCapturedPieces(match);
             Console.WriteLine();
-            Console.WriteLine($"Turno: {match.Turn}");
+            Console.WriteLine($"Turn: {match.Turn}");
 
             if (!match.Finished)
             {
-                Console.WriteLine($"Aguardando jogada: {ColorName(match.CurrentPlayer)}");
+                Console.WriteLine($"Waiting for player: {ColorName(match.CurrentPlayer)}");
                 if (match.Check)
                 {
-                    Console.WriteLine("XEQUE!");
+                    Console.WriteLine("CHECK!");
                 }
             }
             else if (match.Checkmate)
             {
-                Console.WriteLine("XEQUE-MATE!");
-                Console.WriteLine($"Vencedor: {ColorName(match.CurrentPlayer)}");
+                Console.WriteLine("CHECKMATE!");
+                Console.WriteLine($"Winner: {ColorName(match.CurrentPlayer)}");
             }
             else if (match.Stalemate)
             {
-                Console.WriteLine("Afogamento (stalemate)! A partida terminou empatada.");
+                Console.WriteLine("STALEMATE! The game ended in a draw.");
             }
         }
 
         public static string ColorName(Color color)
         {
-            return color == Color.Write ? "Brancas" : "Pretas";
+            return color == Color.Write ? "White" : "Black";
         }
 
         private static void PrintCapturedPieces(ChessMatch match)
         {
-            Console.WriteLine("Peças capturadas:");
-            Console.Write("Brancas: ");
+            Console.WriteLine("Captured pieces:");
+            Console.Write("White: ");
             PrintSet(match.CapturedPieces(Color.Write));
-            Console.Write("Pretas:  ");
+            Console.Write("Black: ");
             ConsoleColor aux = Console.ForegroundColor;
             Console.ForegroundColor = ConsoleColor.Yellow;
             PrintSet(match.CapturedPieces(Color.Black));
@@ -127,7 +127,7 @@ namespace XadrezConsole
             input = input.Trim().ToLower();
             if (input.Length != 2 || input[0] < 'a' || input[0] > 'h' || input[1] < '1' || input[1] > '8')
             {
-                throw new chessboardException("Posição inválida! Use o formato coluna+linha, ex: e2");
+                throw new chessboardException("Invalid position! Use the column+line format, e.g. e2");
             }
             return new ChessPosition(input[0], input[1] - '0');
         }

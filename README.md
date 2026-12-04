@@ -15,12 +15,12 @@ O projeto implementa todas as regras oficiais do xadrez — incluindo as jogadas
 1 R N B Q K B - R
   a b c d e f g h
 
-Peças capturadas:
-Brancas: []
-Pretas:  []
+Captured pieces:
+White: []
+Black: []
 
-Turno: 4
-Aguardando jogada: Pretas
+Turn: 4
+Waiting for player: Black
 ```
 
 ## ✨ Funcionalidades
@@ -44,8 +44,8 @@ Aguardando jogada: Pretas
 Pré-requisito: [.NET SDK 10](https://dotnet.microsoft.com/download)
 
 ```bash
-git clone https://github.com/DanielBila/XadrezCosole.git
-cd XadrezCosole
+git clone https://github.com/DanielBila/XadrezConsole.git
+cd XadrezConsole
 dotnet run --project XadrezConsole
 ```
 

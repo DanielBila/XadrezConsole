@@ -130,7 +130,7 @@ namespace XadrezConsole.Chass
             if (IsInCheck(CurrentPlayer))
             {
                 UndoMove(origin, destination, captured);
-                throw new chessboardException("Você não pode deixar seu rei em xeque!");
+                throw new chessboardException("You cannot put your own king in check!");
             }
 
             Piace p = Board.piace(destination)!;
@@ -171,15 +171,15 @@ namespace XadrezConsole.Chass
             Piace? p = Board.piace(position);
             if (p == null)
             {
-                throw new chessboardException("Não existe peça na posição de origem escolhida!");
+                throw new chessboardException("There is no piece at the chosen origin position!");
             }
             if (p.Color != CurrentPlayer)
             {
-                throw new chessboardException("A peça de origem escolhida não é sua!");
+                throw new chessboardException("The chosen piece is not yours!");
             }
             if (!p.HasPossibleMoves())
             {
-                throw new chessboardException("Não há movimentos possíveis para a peça de origem escolhida!");
+                throw new chessboardException("There are no possible moves for the chosen piece!");
             }
         }
 
@@ -188,7 +188,7 @@ namespace XadrezConsole.Chass
             Board.positionValidation(destination);
             if (!Board.piace(origin)!.CanMoveTo(destination))
             {
-                throw new chessboardException("Posição de destino inválida!");
+                throw new chessboardException("Invalid destination position!");
             }
         }
 
@@ -232,7 +232,7 @@ namespace XadrezConsole.Chass
             King? king = FindKing(color);
             if (king == null)
             {
-                throw new chessboardException($"Não existe rei da cor {color} no tabuleiro!");
+                throw new chessboardException($"There is no {color} king on the board!");
             }
             return IsSquareAttacked(king.Position, Adversary(color));
         }

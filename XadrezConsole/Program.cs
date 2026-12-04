@@ -18,7 +18,7 @@ namespace XadrezConsole
                     Screen.PrintMatch(match);
 
                     Console.WriteLine();
-                    Console.Write("Origem: ");
+                    Console.Write("Origin: ");
                     Position origin = Screen.ReadChessPosition().ToPosition();
                     match.ValidateOrigin(origin);
 
@@ -28,7 +28,7 @@ namespace XadrezConsole
                     Screen.PrintChessBoard(match.Board, possibleMoves);
 
                     Console.WriteLine();
-                    Console.Write("Destino: ");
+                    Console.Write("Destination: ");
                     Position destination = Screen.ReadChessPosition().ToPosition();
                     match.ValidateDestination(origin, destination);
 
@@ -37,7 +37,7 @@ namespace XadrezConsole
                 catch (chessboardException e)
                 {
                     Console.WriteLine(e.Message);
-                    Console.WriteLine("Pressione ENTER para continuar...");
+                    Console.WriteLine("Press ENTER to continue...");
                     if (Console.ReadLine() == null)
                     {
                         return;
